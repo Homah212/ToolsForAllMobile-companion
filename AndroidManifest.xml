@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.otman.toolsforallmobile.mock">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Déclarée pour mémoire : la vraie autorisation se donne dans les
+         options développeur en choisissant cette app comme « position fictive ». -->
+    <uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION"
+        tools:ignore="MockLocation" xmlns:tools="http://schemas.android.com/tools" />
+
+    <application
+        android:allowBackup="true"
+        android:label="ToolsForAllMobile"
+        android:supportsRtl="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Reçoit les coordonnées envoyées par câble depuis l'ordinateur. -->
+        <receiver
+            android:name=".SetReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.otman.toolsforallmobile.mock.SET" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
