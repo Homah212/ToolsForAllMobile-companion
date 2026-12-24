@@ -49,3 +49,22 @@ lancez *Build › Build APK*, ou en ligne de commande : `./gradlew assembleDebug
 
 ## Licence / License
 MIT — © 2026 HomaH212.
+
+## Soutenir mon travail
+
+Je suis développeur indépendant. Derrière chaque application, il y a des nuits de travail, des essais ratés, et l'envie de faire des outils simples et utiles.
+
+Si l'un d'eux vous a rendu service, vous pouvez m'aider à continuer. Chaque don, même petit, m'aide à entretenir mes logiciels et à en créer de nouveaux.
+
+Rien n'est obligatoire. Utiliser mes applications ou en parler autour de vous, c'est déjà un vrai soutien.
+
+Merci du fond du cœur.  
+**HomaH212**
+
+USDT (réseau TRC20) ou TRX :
+
+```
+TVg2iudXL1F5Zij4o15eN6CY9GixWNC8TM
+```
+
+Uniquement sur le réseau Tron : un envoi sur un autre réseau serait perdu. Un don ne donne pas de clé de licence.
